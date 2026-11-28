@@ -5,7 +5,7 @@
 # Website        : https://anamul.pages.dev
 # Channels Amount: 8
 # Live Count     : 8
-# Last Update    : 12:34 AM 29-11-2026 BST
+# Last Update    : 12:37 AM 29-11-2026 BST
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/XkDv6gpS/ireenTV.png" group-title="Bangla" tvg-name="IreenTV Promo",IreenTV Promo
 https://ireentvlive.pages.dev/promo/master.m3u8
@@ -106,6 +106,12 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8ror
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+#EXTINF:-1 tvg-name="Nov 28 - PTT Buenos Aires" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b8b464be-a132-4da3-afd0-93f1a7a7b120/6/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="primevideo",Nov 28 - PTT Buenos Aires
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d93ba0ecbdf1d7bb60ce0ec557424b62:e9002e465c78442ea62e165f34ccd580
+https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprHrqOBhprCvQOA2ZmYXN0bHkCeChmaWQ6MDFhMjIyYzktNTc3Zi03MTQyLThlMmQtMjVmM2VjNjBkY2Q3GQE4oQWhAngzL3cyejZpZDMzY2svb3V0L3YxLzExY2RjMGE5YTM4MDRmYzRiYTRjNTExMWNmMzdjNDFkWCDSseeHeqqtPUZWnfIMNx8TA6mtyzcnOuDfI2QmWk4ATQ/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/w2z6id33ck/out/v1/11cdc0a9a3804fc4ba4c5111cf37c41d/7856320e-422c-4b4c-aeb4-e77e16c13934-cenc.mpd
 #EXTINF:-1 tvg-name="International League T20 2026 - 10th Match - Dubai Capitals vs Gulf Giants (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.90587d79-619b-40b6-9918-14226a0b34cb/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="primevideo",International League T20 2026 - 10th Match - Dubai Capitals vs Gulf Giants (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -130,12 +136,6 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hew9euaa
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7da4cf4e5d70d08dc105a46fe42944f1:70b38fae5d9baf9b4cedfd568bb442a6
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hew9euaay4/out/v1/fab4c018765d4574982ac6d67a51923a/cenc.mpd
-#EXTINF:-1 tvg-name="Nov 28 - PTT Buenos Aires" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b8b464be-a132-4da3-afd0-93f1a7a7b120/6/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="primevideo",Nov 28 - PTT Buenos Aires
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d93ba0ecbdf1d7bb60ce0ec557424b62:e9002e465c78442ea62e165f34ccd580
-https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprHrqOBhprCvQOA2ZmYXN0bHkCeChmaWQ6MDFhMjIyYzktNTc3Zi03MTQyLThlMmQtMjVmM2VjNjBkY2Q3GQE4oQWhAngzL3cyejZpZDMzY2svb3V0L3YxLzExY2RjMGE5YTM4MDRmYzRiYTRjNTExMWNmMzdjNDFkWCDSseeHeqqtPUZWnfIMNx8TA6mtyzcnOuDfI2QmWk4ATQ/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/w2z6id33ck/out/v1/11cdc0a9a3804fc4ba4c5111cf37c41d/7856320e-422c-4b4c-aeb4-e77e16c13934-cenc.mpd
 #EXTINF:-1 tvg-name="Nov 28 - PTT Gyor" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.af13fadd-07bf-431b-9904-bbdc28ca5d62/8/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="primevideo",Nov 28 - PTT Gyor
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
