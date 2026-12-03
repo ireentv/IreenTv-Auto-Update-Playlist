@@ -5,7 +5,7 @@
   "website": "https://anamul.pages.dev",
   "channels_amount": 69,
   "live_count": 69,
-  "last_update": "12:46 AM 04-12-2026 BST",
+  "last_update": "01:01 AM 04-12-2026 BST",
   "events": [
     {
       "match_id": "ireentv_promo",
@@ -379,6 +379,40 @@
     },
     {
       "chno": 22,
+      "name": "[Snooker] [01:00 AM BD] [LIVE] Snooker UK Championship --- Table 1 (FAWA)",
+      "status": "LIVE",
+      "is_live": true,
+      "sport": "Snooker",
+      "event": "Snooker UK Championship --- Table 1",
+      "match_time_bd": "01:00 AM BD",
+      "source_time_gmt1": "20:00",
+      "league": "Snooker",
+      "id": "Live.Event.us",
+      "logo": "https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",
+      "group": "Live Events",
+      "url": "http://193.47.62.41/hls/SASASAAQQ.m3u8",
+      "stream_url": "http://193.47.62.41/hls/SASASAAQQ.m3u8|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
+      "event_page": "http://www.fawanews.sc/Snooker%20UK%20Championship%20---%20Table%201.html"
+    },
+    {
+      "chno": 23,
+      "name": "[Snooker] [01:00 AM BD] [LIVE] Snooker UK Championship --- Table 2 (FAWA)",
+      "status": "LIVE",
+      "is_live": true,
+      "sport": "Snooker",
+      "event": "Snooker UK Championship --- Table 2",
+      "match_time_bd": "01:00 AM BD",
+      "source_time_gmt1": "20:00",
+      "league": "Snooker",
+      "id": "Live.Event.us",
+      "logo": "https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",
+      "group": "Live Events",
+      "url": "http://193.47.62.41/hls/SASASAAQ.m3u8",
+      "stream_url": "http://193.47.62.41/hls/SASASAAQ.m3u8|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
+      "event_page": "http://www.fawanews.sc/Snooker%20UK%20Championship%20---%20Table%202.html"
+    },
+    {
+      "chno": 24,
       "name": "[Basketball Euroleague] [01:00 AM BD] [LIVE] Bayern Munchen vs Paris (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -395,7 +429,7 @@
       "event_page": "http://www.fawanews.sc/Bayern%20Munchen%20vs%20Paris.html"
     },
     {
-      "chno": 23,
+      "chno": 25,
       "name": "[Basketball Euroleague] [12:45 AM BD] [LIVE] Hapoel Tel Aviv vs Olimpia Milano (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -412,10 +446,10 @@
       "event_page": "http://www.fawanews.sc/Hapoel%20Tel%20Aviv%20vs%20Olimpia%20Milano.html"
     },
     {
-      "chno": 24,
-      "name": "[Sweden Allsvenskan] [12:00 AM BD] [LIVE] Varberg vs Orgryte (FAWA)",
-      "status": "LIVE",
-      "is_live": true,
+      "chno": 26,
+      "name": "[Sweden Allsvenskan] [12:00 AM BD] [UPCOMING] Varberg vs Orgryte (FAWA)",
+      "status": "UPCOMING",
+      "is_live": false,
       "sport": "Sweden Allsvenskan",
       "event": "Varberg vs Orgryte",
       "match_time_bd": "12:00 AM BD",
@@ -423,16 +457,16 @@
       "league": "Sweden Allsvenskan",
       "id": "Live.Event.us",
       "logo": "https://pbs.twimg.com/profile_images/1742103773072199680/5WHuWW_h_400x400.jpg",
-      "group": "Live Events",
-      "url": "http://193.47.62.41/hls/hyhyhyAAAAQ.m3u8",
-      "stream_url": "http://193.47.62.41/hls/hyhyhyAAAAQ.m3u8|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
+      "group": "Upcoming Events",
+      "url": null,
+      "stream_url": "http://www.fawanews.sc/Varberg%20vs%20Orgryte.html",
       "event_page": "http://www.fawanews.sc/Varberg%20vs%20Orgryte.html"
     },
     {
-      "chno": 25,
-      "name": "[Spanish Copa del Rey] [12:00 AM BD] [LIVE] Real Avila vs Getafe (FAWA)",
-      "status": "LIVE",
-      "is_live": true,
+      "chno": 27,
+      "name": "[Spanish Copa del Rey] [12:00 AM BD] [UPCOMING] Real Avila vs Getafe (FAWA)",
+      "status": "UPCOMING",
+      "is_live": false,
       "sport": "Spanish Copa del Rey",
       "event": "Real Avila vs Getafe",
       "match_time_bd": "12:00 AM BD",
@@ -440,13 +474,13 @@
       "league": "Spanish Copa del Rey",
       "id": "Live.Event.us",
       "logo": "https://pbs.twimg.com/profile_images/2101254000578277376/h8YfIsY3_400x400.jpg",
-      "group": "Live Events",
-      "url": "http://193.47.62.41/hls/httt.m3u8",
-      "stream_url": "http://193.47.62.41/hls/httt.m3u8|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
+      "group": "Upcoming Events",
+      "url": null,
+      "stream_url": "http://www.fawanews.sc/Real%20Avila%20vs%20Getafe.html",
       "event_page": "http://www.fawanews.sc/Real%20Avila%20vs%20Getafe.html"
     },
     {
-      "chno": 26,
+      "chno": 28,
       "name": "[Spanish Copa del Rey] [12:00 AM BD] [UPCOMING] Atletico Paso vs Sevilla (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -463,7 +497,7 @@
       "event_page": "http://www.fawanews.sc/Atletico%20Paso%20vs%20Sevilla.html"
     },
     {
-      "chno": 27,
+      "chno": 29,
       "name": "[Romania Cup] [12:00 AM BD] [UPCOMING] Univ Craiova vs Dinamo Bucuresti (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -480,7 +514,7 @@
       "event_page": "http://www.fawanews.sc/Univ%20Craiova%20vs%20Dinamo%20Bucuresti.html"
     },
     {
-      "chno": 28,
+      "chno": 30,
       "name": "[Romania Cup] [12:00 AM BD] [UPCOMING] FC Bacau vs FC Voluntari (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -497,7 +531,7 @@
       "event_page": "http://www.fawanews.sc/FC%20Bacau%20vs%20FC%20Voluntari.html"
     },
     {
-      "chno": 29,
+      "chno": 31,
       "name": "[Egypt League Cup] [12:00 AM BD] [UPCOMING] El Gaish vs Al Ittihad (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -514,7 +548,7 @@
       "event_page": "http://www.fawanews.sc/El%20Gaish%20vs%20Al%20Ittihad.html"
     },
     {
-      "chno": 30,
+      "chno": 32,
       "name": "[Handball EHF Euro Women] [12:00 AM BD] [UPCOMING] Denmark W vs Spain W (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -531,7 +565,7 @@
       "event_page": "http://www.fawanews.sc/Denmark%20W%20vs%20Spain%20W.html"
     },
     {
-      "chno": 31,
+      "chno": 33,
       "name": "[Sweden Hockey SHL] [12:00 AM BD] [UPCOMING] Rogle vs Vaxjo (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -548,7 +582,7 @@
       "event_page": "http://www.fawanews.sc/Rogle%20vs%20Vaxjo.html"
     },
     {
-      "chno": 32,
+      "chno": 34,
       "name": "[Sweden Hockey SHL] [12:00 AM BD] [UPCOMING] Orebro vs Lulea (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -565,7 +599,7 @@
       "event_page": "http://www.fawanews.sc/Orebro%20vs%20Lulea.html"
     },
     {
-      "chno": 33,
+      "chno": 35,
       "name": "[Sweden Hockey SHL] [12:00 AM BD] [UPCOMING] Malmo vs Brynas (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -582,7 +616,7 @@
       "event_page": "http://www.fawanews.sc/Malmo%20vs%20Brynas.html"
     },
     {
-      "chno": 34,
+      "chno": 36,
       "name": "[Sweden Hockey SHL] [12:00 AM BD] [UPCOMING] Linkoping vs Farjestad (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -599,7 +633,7 @@
       "event_page": "http://www.fawanews.sc/Linkoping%20vs%20Farjestad.html"
     },
     {
-      "chno": 35,
+      "chno": 37,
       "name": "[Sweden Hockey SHL] [12:00 AM BD] [UPCOMING] IF Bjorkloven vs Djurgarden (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -616,7 +650,7 @@
       "event_page": "http://www.fawanews.sc/IF%20Bjorkloven%20vs%20Djurgarden.html"
     },
     {
-      "chno": 36,
+      "chno": 38,
       "name": "[Sweden Hockey SHL] [12:00 AM BD] [UPCOMING] HV 71 vs Skelleftea (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -633,7 +667,7 @@
       "event_page": "http://www.fawanews.sc/HV%2071%20vs%20Skelleftea.html"
     },
     {
-      "chno": 37,
+      "chno": 39,
       "name": "[Sweden Hockey SHL] [12:00 AM BD] [UPCOMING] Frolunda vs Timra (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -650,7 +684,7 @@
       "event_page": "http://www.fawanews.sc/Frolunda%20vs%20Timra.html"
     },
     {
-      "chno": 38,
+      "chno": 40,
       "name": "[Dutch KNVB Beker] [11:45 PM BD] [UPCOMING] FC Emmen vs FC Utrecht (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -667,7 +701,7 @@
       "event_page": "http://www.fawanews.sc/FC%20Emmen%20vs%20FC%20Utrecht.html"
     },
     {
-      "chno": 39,
+      "chno": 41,
       "name": "[Basketball Euroleague] [11:45 PM BD] [UPCOMING] Fenerbahce vs Crvena Zvezda (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -684,7 +718,7 @@
       "event_page": "http://www.fawanews.sc/Fenerbahce%20vs%20Crvena%20Zvezda.html"
     },
     {
-      "chno": 40,
+      "chno": 42,
       "name": "[Basketball Euroleague] [11:30 PM BD] [UPCOMING] Anadolu Efes vs Valencia (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -701,7 +735,7 @@
       "event_page": "http://www.fawanews.sc/Anadolu%20Efes%20vs%20Valencia.html"
     },
     {
-      "chno": 41,
+      "chno": 43,
       "name": "[Saudi Premier League] [11:30 PM BD] [UPCOMING] Al Hilal vs Al Diriyah (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -718,7 +752,7 @@
       "event_page": "http://www.fawanews.sc/Al%20Hilal%20vs%20Al%20Diriyah.html"
     },
     {
-      "chno": 42,
+      "chno": 44,
       "name": "[Turkey Cup] [11:30 PM BD] [UPCOMING] Goztepe vs Erciyes 38 (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -735,7 +769,7 @@
       "event_page": "http://www.fawanews.sc/Goztepe%20vs%20Erciyes%2038.html"
     },
     {
-      "chno": 43,
+      "chno": 45,
       "name": "[Golf] [11:30 PM BD] [UPCOMING] Golf Hero World Challenge (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -752,7 +786,7 @@
       "event_page": "http://www.fawanews.sc/Golf%20Hero%20World%20Challenge.html"
     },
     {
-      "chno": 44,
+      "chno": 46,
       "name": "[Basketball ENBL] [11:15 PM BD] [UPCOMING] AEL vs Zrinjski Mostar (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -769,7 +803,7 @@
       "event_page": "http://www.fawanews.sc/AEL%20vs%20Zrinjski%20Mostar.html"
     },
     {
-      "chno": 45,
+      "chno": 47,
       "name": "[Croatia 1 HNL] [11:00 PM BD] [UPCOMING] Rijeka vs Dinamo Zagreb (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -786,55 +820,21 @@
       "event_page": "http://www.fawanews.sc/Rijeka%20vs%20Dinamo%20Zagreb.html"
     },
     {
-      "chno": 46,
-      "name": "[Hungary NB 1 Liga] [10:45 PM BD] [UPCOMING] Ferencvaros vs Honved (FAWA)",
-      "status": "UPCOMING",
-      "is_live": false,
-      "sport": "Hungary NB 1 Liga",
-      "event": "Ferencvaros vs Honved",
-      "match_time_bd": "10:45 PM BD",
-      "source_time_gmt1": "17:45",
-      "league": "Hungary NB 1 Liga",
-      "id": "Live.Event.us",
-      "logo": "https://pbs.twimg.com/profile_images/1619022597298995203/iCFS2Ka1_400x400.jpg",
-      "group": "Upcoming Events",
-      "url": null,
-      "stream_url": "http://www.fawanews.sc/Ferencvaros%20vs%20Honved.html",
-      "event_page": "http://www.fawanews.sc/Ferencvaros%20vs%20Honved.html"
-    },
-    {
-      "chno": 47,
-      "name": "[Snooker] [01:00 AM BD] [UPCOMING] Snooker UK Championship --- Table 1 (FAWA)",
-      "status": "UPCOMING",
-      "is_live": false,
-      "sport": "Snooker",
-      "event": "Snooker UK Championship --- Table 1",
-      "match_time_bd": "01:00 AM BD",
-      "source_time_gmt1": "20:00",
-      "league": "Snooker",
-      "id": "Live.Event.us",
-      "logo": "https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",
-      "group": "Upcoming Events",
-      "url": null,
-      "stream_url": "http://www.fawanews.sc/Snooker%20UK%20Championship%20---%20Table%201.html",
-      "event_page": "http://www.fawanews.sc/Snooker%20UK%20Championship%20---%20Table%201.html"
-    },
-    {
       "chno": 48,
-      "name": "[Snooker] [03:00 PM BD] [UPCOMING] Snooker UK Championship --- Table 2 (FAWA)",
+      "name": "[Horse Racing] [04:00 PM BD] [UPCOMING] Horse Racing --- CH 2 (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
-      "sport": "Snooker",
-      "event": "Snooker UK Championship --- Table 2",
-      "match_time_bd": "03:00 PM BD",
-      "source_time_gmt1": "10:00",
-      "league": "Snooker",
+      "sport": "Horse Racing",
+      "event": "Horse Racing --- CH 2",
+      "match_time_bd": "04:00 PM BD",
+      "source_time_gmt1": "11:00",
+      "league": "Horse Racing",
       "id": "Live.Event.us",
-      "logo": "https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",
+      "logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
       "group": "Upcoming Events",
       "url": null,
-      "stream_url": "http://www.fawanews.sc/Snooker%20UK%20Championship%20---%20Table%202.html",
-      "event_page": "http://www.fawanews.sc/Snooker%20UK%20Championship%20---%20Table%202.html"
+      "stream_url": "http://www.fawanews.sc/Horse%20Racing%2022.html",
+      "event_page": "http://www.fawanews.sc/Horse%20Racing%2022.html"
     },
     {
       "chno": 49,
