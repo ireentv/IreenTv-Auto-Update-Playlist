@@ -5,7 +5,7 @@
   "website": "https://anamul.pages.dev",
   "channels_amount": 114,
   "live_count": 114,
-  "last_update": "01:17 AM 05-12-2026 BST",
+  "last_update": "01:31 AM 05-12-2026 BST",
   "events": [
     {
       "match_id": "ireentv_promo",
@@ -396,6 +396,23 @@
     },
     {
       "chno": 23,
+      "name": "[Belgium Cup] [01:30 AM BD] [LIVE] Club Brugge KV vs Beveren (FAWA)",
+      "status": "LIVE",
+      "is_live": true,
+      "sport": "Belgium Cup",
+      "event": "Club Brugge KV vs Beveren",
+      "match_time_bd": "01:30 AM BD",
+      "source_time_gmt1": "20:30",
+      "league": "Belgium Cup",
+      "id": "Live.Event.us",
+      "logo": "https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg",
+      "group": "Live Events",
+      "url": "http://193.47.62.50/hls/D888QQAA.m3u8",
+      "stream_url": "http://193.47.62.50/hls/D888QQAA.m3u8|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
+      "event_page": "http://www.fawanews.sc/Club%20Brugge%20KV%20vs%20Beveren.html"
+    },
+    {
+      "chno": 24,
       "name": "[Poland Ekstraklasa] [01:30 AM BD] [LIVE] Zaglebie vs Wisla (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -412,7 +429,7 @@
       "event_page": "http://www.fawanews.sc/Zaglebie%20vs%20Wisla.html"
     },
     {
-      "chno": 24,
+      "chno": 25,
       "name": "[Scottish Championship] [01:30 AM BD] [LIVE] Livingston vs Raith (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -429,10 +446,10 @@
       "event_page": "http://www.fawanews.sc/Livingston%20vs%20Raith.html"
     },
     {
-      "chno": 25,
-      "name": "[Poland Division 1] [01:30 AM BD] [LIVE] Stal Mielec vs Arka Gdynia (FAWA)",
-      "status": "LIVE",
-      "is_live": true,
+      "chno": 26,
+      "name": "[Poland Division 1] [01:30 AM BD] [UPCOMING] Stal Mielec vs Arka Gdynia (FAWA)",
+      "status": "UPCOMING",
+      "is_live": false,
       "sport": "Poland Division 1",
       "event": "Stal Mielec vs Arka Gdynia",
       "match_time_bd": "01:30 AM BD",
@@ -440,13 +457,13 @@
       "league": "Poland Division 1",
       "id": "Live.Event.us",
       "logo": "https://pbs.twimg.com/profile_images/720539064781262848/q0CEFj5f_400x400.jpg",
-      "group": "Live Events",
-      "url": "http://193.47.62.50/hls/D888QQAAQQ.m3u8",
-      "stream_url": "http://193.47.62.50/hls/D888QQAAQQ.m3u8|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
+      "group": "Upcoming Events",
+      "url": null,
+      "stream_url": "http://www.fawanews.sc/Stal%20Mielec%20vs%20Arka%20Gdynia.html",
       "event_page": "http://www.fawanews.sc/Stal%20Mielec%20vs%20Arka%20Gdynia.html"
     },
     {
-      "chno": 26,
+      "chno": 27,
       "name": "[Italy Serie B] [01:30 AM BD] [UPCOMING] Pisa vs Sampdoria (FAWA)",
       "status": "UPCOMING",
       "is_live": false,
@@ -461,23 +478,6 @@
       "url": null,
       "stream_url": "http://www.fawanews.sc/Pisa%20vs%20Sampdoria.html",
       "event_page": "http://www.fawanews.sc/Pisa%20vs%20Sampdoria.html"
-    },
-    {
-      "chno": 27,
-      "name": "[Belgium Cup] [01:30 AM BD] [UPCOMING] Club Brugge KV vs Beveren (FAWA)",
-      "status": "UPCOMING",
-      "is_live": false,
-      "sport": "Belgium Cup",
-      "event": "Club Brugge KV vs Beveren",
-      "match_time_bd": "01:30 AM BD",
-      "source_time_gmt1": "20:30",
-      "league": "Belgium Cup",
-      "id": "Live.Event.us",
-      "logo": "https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg",
-      "group": "Upcoming Events",
-      "url": null,
-      "stream_url": "http://www.fawanews.sc/Club%20Brugge%20KV%20vs%20Beveren.html",
-      "event_page": "http://www.fawanews.sc/Club%20Brugge%20KV%20vs%20Beveren.html"
     },
     {
       "chno": 28,
