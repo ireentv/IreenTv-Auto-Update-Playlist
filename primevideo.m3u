@@ -3,9 +3,9 @@
 # Developer      : MD ANAMUL HOQUE
 # Telegram       : https://t.me/ireentv
 # Website        : https://anamul.pages.dev
-# Channels Amount: 2
-# Live Count     : 2
-# Last Update    : 04:05 PM 21-12-2026 BST
+# Channels Amount: 3
+# Live Count     : 3
+# Last Update    : 04:07 PM 21-12-2026 BST
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/XkDv6gpS/ireenTV.png" group-title="Bangla" tvg-name="IreenTV Promo",IreenTV Promo
 https://ireentvlive.pages.dev/promo/master.m3u8
@@ -34,3 +34,9 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ofvvguo9
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=00ba1246b8dc4783fb36511dc0333e1f:0626f88483f3aec1592f4ef815b92ebc
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ofvvguo95r/out/v1/ba44a38786294251a32bc59dcc215d2c/cenc.mpd
+#EXTINF:-1 tvg-name="Dec 21 - PTT Loughborough" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.972ef4f4-fef0-4366-b1d8-f6fa8d94800d/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="primevideo",Dec 21 - PTT Loughborough
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1d1435a4c5af0ccce86c2fab2fab5a9:5ff396d33c6c5284dc60de4015791308
+https://a184live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprPL-3BhprKPk3A2Zha2FtYWkCeChmaWQ6MDFhMjk4MGQtODA4Ni03MTYzLTg0MDItNTZlNTZhMWUyNWYzGQE4oQWhAngzL3B2eGV0Y3ZpMHcvb3V0L3YxLzJjNzc4NTE0Y2Y4ZTQwODA5NzdjZTQwMDEzNjFmMDk3WCBcyyoYd4-N4r0L-kE8bAtTNuSpCbeDU2gil2OfQp6uXA/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/pvxetcvi0w/out/v1/2c778514cf8e4080977ce4001361f097/37bca6b9-2c99-486b-b559-fb660f61ad69-cenc.mpd
