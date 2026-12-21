@@ -5,11 +5,17 @@
 # Website        : https://anamul.pages.dev
 # Channels Amount: 4
 # Live Count     : 4
-# Last Update    : 11:02 AM 21-12-2026 BST
+# Last Update    : 11:06 AM 21-12-2026 BST
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/XkDv6gpS/ireenTV.png" group-title="Bangla" tvg-name="IreenTV Promo",IreenTV Promo
 https://ireentvlive.pages.dev/promo/master.m3u8
 
+#EXTINF:-1 tvg-name="Dec 21 - PTT Hyogo" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.83b384bd-4517-4da4-a64c-fdbc9bf67fb5/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="primevideo",Dec 21 - PTT Hyogo
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2be94cb96587809a170058db64ee6705:d4fae8c487fe0970c11195c243c8dcd4
+https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprPEEpBhprKHqpA2ZmYXN0bHkCeChmaWQ6MDFhMjk2MWYtMjZhZS03N2VhLWFkNjEtYjg0YWJmNWFkM2QxGQE4oQWhAngzL2N5dGh1enp4ODAvb3V0L3YxL2ViYzlmY2I1M2VkZDRmMTM5ZGEyNzNlNjU0ZTZmYjljWCACGgS9_LXVHHgVfyyH8mMq-mngo2WL0kS5IqFJLIdLgA/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/cythuzzx80/out/v1/ebc9fcb53edd4f139da273e654e6fb9c/54dbcd2a-8e71-4fac-bdc4-749f6e768dc0-cenc.mpd
 #EXTINF:-1 tvg-name="WPT Prime Championship Final Table" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5e04c92f-2438-448d-9efa-7feafd79b1f7/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="primevideo",WPT Prime Championship Final Table
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -40,9 +46,3 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/aobrv1pe
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=804d9f965f24d87f0e6d37312ef7a9dc:4985f8259eceda7a4fd9c29670990b71
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/aobrv1pefk/out/v1/cdd72704b2d24176a1a6067502444880/cenc.mpd
-#EXTINF:-1 tvg-name="Dec 21 - PTT Hyogo" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.83b384bd-4517-4da4-a64c-fdbc9bf67fb5/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="primevideo",Dec 21 - PTT Hyogo
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2be94cb96587809a170058db64ee6705:d4fae8c487fe0970c11195c243c8dcd4
-https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprPEEpBhprKHqpA2ZmYXN0bHkCeChmaWQ6MDFhMjk2MWYtMjZhZS03N2VhLWFkNjEtYjg0YWJmNWFkM2QxGQE4oQWhAngzL2N5dGh1enp4ODAvb3V0L3YxL2ViYzlmY2I1M2VkZDRmMTM5ZGEyNzNlNjU0ZTZmYjljWCACGgS9_LXVHHgVfyyH8mMq-mngo2WL0kS5IqFJLIdLgA/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/cythuzzx80/out/v1/ebc9fcb53edd4f139da273e654e6fb9c/54dbcd2a-8e71-4fac-bdc4-749f6e768dc0-cenc.mpd
