@@ -5,7 +5,7 @@
   "website": "https://anamul.pages.dev",
   "channels_amount": 48,
   "live_count": 48,
-  "last_update": "01:17 AM 23-12-2026 BST",
+  "last_update": "01:31 AM 23-12-2026 BST",
   "events": [
     {
       "match_id": "ireentv_promo",
@@ -73,9 +73,9 @@
     },
     {
       "chno": 4,
-      "name": "[Basketball Euroleague] [01:30 AM BD] [UPCOMING] Virtus Bologna vs Real Madrid (FAWA)",
-      "status": "UPCOMING",
-      "is_live": false,
+      "name": "[Basketball Euroleague] [01:30 AM BD] [LIVE] Virtus Bologna vs Real Madrid (FAWA)",
+      "status": "LIVE",
+      "is_live": true,
       "sport": "Basketball Euroleague",
       "event": "Virtus Bologna vs Real Madrid",
       "match_time_bd": "01:30 AM BD",
@@ -83,9 +83,9 @@
       "league": "Basketball Euroleague",
       "id": "Live.Event.us",
       "logo": "https://pbs.twimg.com/profile_images/2018282038109810688/wNoYio2o_400x400.jpg",
-      "group": "Upcoming Events",
-      "url": null,
-      "stream_url": "http://www.fawanews.sc/Virtus%20Bologna%20vs%20Real%20Madrid.html",
+      "group": "Live Events",
+      "url": "http://193.47.62.41/hls/sssss.m3u8",
+      "stream_url": "http://193.47.62.41/hls/sssss.m3u8|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
       "event_page": "http://www.fawanews.sc/Virtus%20Bologna%20vs%20Real%20Madrid.html"
     },
     {
@@ -107,11 +107,11 @@
     },
     {
       "chno": 6,
-      "name": "[Basketball Euroleague] [01:00 AM BD] [LIVE] Bayern Munchen vs Olympiacos (FAWA)",
+      "name": "[Basketball Euroleague] [01:00 AM BD] [LIVE] Bayern Munchen vs Olympiacos --- CH 1 (FAWA)",
       "status": "LIVE",
       "is_live": true,
       "sport": "Basketball Euroleague",
-      "event": "Bayern Munchen vs Olympiacos",
+      "event": "Bayern Munchen vs Olympiacos --- CH 1",
       "match_time_bd": "01:00 AM BD",
       "source_time_gmt1": "20:00",
       "league": "Basketball Euroleague",
@@ -124,6 +124,23 @@
     },
     {
       "chno": 7,
+      "name": "[Basketball Euroleague] [01:00 AM BD] [LIVE] Bayern Munchen vs Olympiacos --- CH 2 (FAWA)",
+      "status": "LIVE",
+      "is_live": true,
+      "sport": "Basketball Euroleague",
+      "event": "Bayern Munchen vs Olympiacos --- CH 2",
+      "match_time_bd": "01:00 AM BD",
+      "source_time_gmt1": "20:00",
+      "league": "Basketball Euroleague",
+      "id": "Live.Event.us",
+      "logo": "https://pbs.twimg.com/profile_images/2018282038109810688/wNoYio2o_400x400.jpg",
+      "group": "Live Events",
+      "url": "https://pullal-ibo.njyg56.com/live/sd-6wXrnixVRgFpUSEQuC.m3u8?auth_key=1798312027-0-0-cc209116d25be8f2d3e713cd3293bbf4",
+      "stream_url": "https://pullal-ibo.njyg56.com/live/sd-6wXrnixVRgFpUSEQuC.m3u8?auth_key=1798312027-0-0-cc209116d25be8f2d3e713cd3293bbf4|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
+      "event_page": "http://www.fawanews.sc/Bayern%20Munchen%20vs%20Olympiacos%20---%20CH%202.html"
+    },
+    {
+      "chno": 8,
       "name": "[Basketball Euroleague] [01:00 AM BD] [LIVE] Lyon-Villeurbanne vs Barcelona (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -140,7 +157,41 @@
       "event_page": "http://www.fawanews.sc/Lyon-Villeurbanne%20vs%20Barcelona.html"
     },
     {
-      "chno": 8,
+      "chno": 9,
+      "name": "[English EFL Trophy] [01:00 AM BD] [LIVE] Barnet vs Leicester City --- CH 1 (FAWA)",
+      "status": "LIVE",
+      "is_live": true,
+      "sport": "English EFL Trophy",
+      "event": "Barnet vs Leicester City --- CH 1",
+      "match_time_bd": "01:00 AM BD",
+      "source_time_gmt1": "20:00",
+      "league": "English EFL Trophy",
+      "id": "Live.Event.us",
+      "logo": "https://pbs.twimg.com/profile_images/1346475508427444227/5uvtuoM-_400x400.jpg",
+      "group": "Live Events",
+      "url": "http://193.47.62.59/hls/DUUU.m3u8",
+      "stream_url": "http://193.47.62.59/hls/DUUU.m3u8|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
+      "event_page": "http://www.fawanews.sc/Barnet%20vs%20Leicester%20City.html"
+    },
+    {
+      "chno": 10,
+      "name": "[English EFL Trophy] [01:00 AM BD] [UPCOMING] Barnet vs Leicester City --- CH 2 (FAWA)",
+      "status": "UPCOMING",
+      "is_live": false,
+      "sport": "English EFL Trophy",
+      "event": "Barnet vs Leicester City --- CH 2",
+      "match_time_bd": "01:00 AM BD",
+      "source_time_gmt1": "20:00",
+      "league": "English EFL Trophy",
+      "id": "Live.Event.us",
+      "logo": "https://pbs.twimg.com/profile_images/1346475508427444227/5uvtuoM-_400x400.jpg",
+      "group": "Upcoming Events",
+      "url": null,
+      "stream_url": "http://www.fawanews.sc/Barnet%20vs%20Leicester%20City%20---%20CH%202.html",
+      "event_page": "http://www.fawanews.sc/Barnet%20vs%20Leicester%20City%20---%20CH%202.html"
+    },
+    {
+      "chno": 11,
       "name": "[English EFL Trophy] [01:00 AM BD] [LIVE] Wycombe vs Arsenal U21 (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -157,7 +208,7 @@
       "event_page": "http://www.fawanews.sc/Wycombe%20vs%20Arsenal%20U21.html"
     },
     {
-      "chno": 9,
+      "chno": 12,
       "name": "[English EFL Trophy] [01:00 AM BD] [LIVE] Notts County vs Blackpool (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -174,7 +225,7 @@
       "event_page": "http://www.fawanews.sc/Notts%20County%20vs%20Blackpool.html"
     },
     {
-      "chno": 10,
+      "chno": 13,
       "name": "[English EFL Trophy] [01:00 AM BD] [LIVE] Luton vs Crystal Palace U21 (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -191,24 +242,7 @@
       "event_page": "http://www.fawanews.sc/Luton%20vs%20Crystal%20Palace%20U21.html"
     },
     {
-      "chno": 11,
-      "name": "[English EFL Trophy] [01:00 AM BD] [LIVE] Barnet vs Leicester City (FAWA)",
-      "status": "LIVE",
-      "is_live": true,
-      "sport": "English EFL Trophy",
-      "event": "Barnet vs Leicester City",
-      "match_time_bd": "01:00 AM BD",
-      "source_time_gmt1": "20:00",
-      "league": "English EFL Trophy",
-      "id": "Live.Event.us",
-      "logo": "https://pbs.twimg.com/profile_images/1346475508427444227/5uvtuoM-_400x400.jpg",
-      "group": "Live Events",
-      "url": "http://193.47.62.59/hls/DUUU.m3u8",
-      "stream_url": "http://193.47.62.59/hls/DUUU.m3u8|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
-      "event_page": "http://www.fawanews.sc/Barnet%20vs%20Leicester%20City.html"
-    },
-    {
-      "chno": 12,
+      "chno": 14,
       "name": "[Portugal Primeira Liga] [12:45 AM BD] [LIVE] Sportng Braga vs Academico Viseu --- CH 1 (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -225,7 +259,7 @@
       "event_page": "http://www.fawanews.sc/Sportng%20Braga%20vs%20Academico%20Viseu.html"
     },
     {
-      "chno": 13,
+      "chno": 15,
       "name": "[Portugal Primeira Liga] [12:45 AM BD] [LIVE] Sportng Braga vs Academico Viseu --- CH 2 (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -242,12 +276,12 @@
       "event_page": "http://www.fawanews.sc/Sportng%20Braga%20vs%20Academico%20Viseu%20---%20CH%202.html"
     },
     {
-      "chno": 14,
-      "name": "[Basketball Euroleague] [12:45 AM BD] [LIVE] Hapoel Tel Aviv vs Partizan (FAWA)",
+      "chno": 16,
+      "name": "[Basketball Euroleague] [12:45 AM BD] [LIVE] Hapoel Tel Aviv vs Partizan --- CH 1 (FAWA)",
       "status": "LIVE",
       "is_live": true,
       "sport": "Basketball Euroleague",
-      "event": "Hapoel Tel Aviv vs Partizan",
+      "event": "Hapoel Tel Aviv vs Partizan --- CH 1",
       "match_time_bd": "12:45 AM BD",
       "source_time_gmt1": "19:45",
       "league": "Basketball Euroleague",
@@ -259,7 +293,24 @@
       "event_page": "http://www.fawanews.sc/Hapoel%20Tel%20Aviv%20vs%20Partizan.html"
     },
     {
-      "chno": 15,
+      "chno": 17,
+      "name": "[Basketball Euroleague] [12:45 AM BD] [LIVE] Hapoel Tel Aviv vs Partizan --- CH 2 (FAWA)",
+      "status": "LIVE",
+      "is_live": true,
+      "sport": "Basketball Euroleague",
+      "event": "Hapoel Tel Aviv vs Partizan --- CH 2",
+      "match_time_bd": "12:45 AM BD",
+      "source_time_gmt1": "19:45",
+      "league": "Basketball Euroleague",
+      "id": "Live.Event.us",
+      "logo": "https://pbs.twimg.com/profile_images/2018282038109810688/wNoYio2o_400x400.jpg",
+      "group": "Live Events",
+      "url": "https://pullal-ibo.njyg56.com/live/sd-6wXrniwjbzDerNq1xa.m3u8?auth_key=1798310797-0-0-997cc5fc04ac863af8a7d7e117fe0308",
+      "stream_url": "https://pullal-ibo.njyg56.com/live/sd-6wXrniwjbzDerNq1xa.m3u8?auth_key=1798310797-0-0-997cc5fc04ac863af8a7d7e117fe0308|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
+      "event_page": "http://www.fawanews.sc/Hapoel%20Tel%20Aviv%20vs%20Partizan%20---%20CH%202.html"
+    },
+    {
+      "chno": 18,
       "name": "[Basketball Champions League] [12:30 AM BD] [LIVE] Antwerp Giants vs AEK Athens (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -276,7 +327,7 @@
       "event_page": "http://www.fawanews.sc/Antwerp%20Giants%20vs%20AEK%20Athens.html"
     },
     {
-      "chno": 16,
+      "chno": 19,
       "name": "[Basketball Eurocup] [12:00 AM BD] [LIVE] Aris vs Rostock (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -293,7 +344,7 @@
       "event_page": "http://www.fawanews.sc/Aris%20vs%20Rostock.html"
     },
     {
-      "chno": 17,
+      "chno": 20,
       "name": "[Egypt Premier League] [12:00 AM BD] [LIVE] National Bank Egypt vs Al Qanah (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -310,7 +361,7 @@
       "event_page": "http://www.fawanews.sc/National%20Bank%20Egypt%20vs%20Al%20Qanah.html"
     },
     {
-      "chno": 18,
+      "chno": 21,
       "name": "[Egypt Premier League] [12:00 AM BD] [LIVE] Ghazl El Mahallah vs Arab Contractors (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -327,7 +378,7 @@
       "event_page": "http://www.fawanews.sc/Ghazl%20El%20Mahallah%20vs%20Arab%20Contractors.html"
     },
     {
-      "chno": 19,
+      "chno": 22,
       "name": "[Portugal Liga 2] [12:00 AM BD] [LIVE] FC Porto B vs Sporting CP B (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -344,7 +395,7 @@
       "event_page": "http://www.fawanews.sc/FC%20Porto%20B%20vs%20Sporting%20CP%20B.html"
     },
     {
-      "chno": 20,
+      "chno": 23,
       "name": "[Turkey Cup] [11:30 PM BD] [LIVE] Fenerbahce vs 24 Erzincanspor (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -361,7 +412,7 @@
       "event_page": "http://www.fawanews.sc/Fenerbahce%20vs%2024%20Erzincanspor.html"
     },
     {
-      "chno": 21,
+      "chno": 24,
       "name": "[Basketball Euroleague] [11:00 PM BD] [LIVE] Besiktas vs Fenerbahce (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -378,7 +429,7 @@
       "event_page": "http://www.fawanews.sc/Besiktas%20vs%20Fenerbahce.html"
     },
     {
-      "chno": 22,
+      "chno": 25,
       "name": "[Alpine Skiing] [11:00 PM BD] [LIVE] Alpine Skiing World Cup (FAWA)",
       "status": "LIVE",
       "is_live": true,
@@ -393,57 +444,6 @@
       "url": "http://193.47.62.55/hls/GIIIA.m3u8",
       "stream_url": "http://193.47.62.55/hls/GIIIA.m3u8|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
       "event_page": "http://www.fawanews.sc/Alpine%20Skiing%20World%20Cup.html"
-    },
-    {
-      "chno": 23,
-      "name": "[Cricket] [08:00 PM BD] [LIVE] South Africa W vs India W (FAWA)",
-      "status": "LIVE",
-      "is_live": true,
-      "sport": "Cricket",
-      "event": "South Africa W vs India W",
-      "match_time_bd": "08:00 PM BD",
-      "source_time_gmt1": "15:00",
-      "league": "Cricket",
-      "id": "Live.Event.us",
-      "logo": "https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg",
-      "group": "Live Events",
-      "url": "http://193.47.62.44/hls/gooo.m3u8",
-      "stream_url": "http://193.47.62.44/hls/gooo.m3u8|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
-      "event_page": "http://www.fawanews.sc/South%20Africa%20W%20vs%20India%20W.html"
-    },
-    {
-      "chno": 24,
-      "name": "[Horse Racing] [06:00 PM BD] [LIVE] Horse Racing --- CH 1 (FAWA)",
-      "status": "LIVE",
-      "is_live": true,
-      "sport": "Horse Racing",
-      "event": "Horse Racing --- CH 1",
-      "match_time_bd": "06:00 PM BD",
-      "source_time_gmt1": "13:00",
-      "league": "Horse Racing",
-      "id": "Live.Event.us",
-      "logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
-      "group": "Live Events",
-      "url": "http://193.47.62.55/hls/vavavava.m3u8",
-      "stream_url": "http://193.47.62.55/hls/vavavava.m3u8|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
-      "event_page": "http://www.fawanews.sc/Horse%20Racing%2011.html"
-    },
-    {
-      "chno": 25,
-      "name": "[Horse Racing] [06:00 PM BD] [LIVE] Horse Racing --- CH 2 (FAWA)",
-      "status": "LIVE",
-      "is_live": true,
-      "sport": "Horse Racing",
-      "event": "Horse Racing --- CH 2",
-      "match_time_bd": "06:00 PM BD",
-      "source_time_gmt1": "13:00",
-      "league": "Horse Racing",
-      "id": "Live.Event.us",
-      "logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
-      "group": "Live Events",
-      "url": "http://193.47.62.55/hls/vavavavaq.m3u8",
-      "stream_url": "http://193.47.62.55/hls/vavavavaq.m3u8|referer=http://www.fawanews.sc/|origin=http://www.fawanews.sc/|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0)%20Gecko%2F20100101%20Firefox%2F146.0",
-      "event_page": "http://www.fawanews.sc/Horse%20Racing%2022.html"
     },
     {
       "chno": 26,
