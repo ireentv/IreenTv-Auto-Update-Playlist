@@ -3,9 +3,9 @@
   "developer": "MD ANAMUL HOQUE",
   "telegram": "https://t.me/ireentv",
   "website": "https://anamul.pages.dev",
-  "channels_amount": 45,
-  "live_count": 45,
-  "last_update": "08:38 PM 25-12-2026 BST",
+  "channels_amount": 48,
+  "live_count": 48,
+  "last_update": "08:46 PM 25-12-2026 BST",
   "events": [
     {
       "match_id": "ireentv_promo",
@@ -613,7 +613,6 @@
         "T SPORTS HD": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
         "T SPORTS - AQ": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
         "T SPORTS FHD": "http://103.209.196.22:84/feed1001/index.m3u8",
-        "FANCODE [IND]": "https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
         "T SPORTS BDIX": "http://103.16.24.4:8083/19.m3u8",
         "T SPORTS HD (Fast)": "https://spchx.bondsplive.site/167590/logosp.webp?&e=.m3u8"
       },
@@ -623,7 +622,6 @@
           "link": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
           "scheme": 0,
           "api": null,
-          "tokenApi": null,
           "tag": "CRICFY_SPORTZX_V1:50033:9e270669823d485b0957bc58"
         },
         {
@@ -631,7 +629,6 @@
           "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
           "scheme": 0,
           "api": null,
-          "tokenApi": null,
           "tag": "CRICFY_SPORTZX_V1:50033:862154f5fbc66ec30d6d8c40"
         },
         {
@@ -639,23 +636,13 @@
           "link": "http://103.209.196.22:84/feed1001/index.m3u8",
           "scheme": 0,
           "api": null,
-          "tokenApi": null,
           "tag": "CRICFY_SPORTZX_V1:50033:b42028015f3aa58397d11813"
-        },
-        {
-          "name": "FANCODE [IND]",
-          "link": "https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-          "scheme": 0,
-          "api": null,
-          "tokenApi": null,
-          "tag": "CRICFY_SPORTZX_V1:50033:6ff6b7d3da4464b246a292dc"
         },
         {
           "name": "T SPORTS BDIX",
           "link": "http://103.16.24.4:8083/19.m3u8",
           "scheme": 0,
           "api": null,
-          "tokenApi": null,
           "tag": "CRICFY_SPORTZX_V1:50033:43f4253415de3e9baf8da1c8"
         },
         {
@@ -1317,6 +1304,63 @@
       "synopsis": "Cricket | Sports Match",
       "status": "LIVE",
       "time": "07:05:00",
+      "cover_image": "",
+      "match_url": "http://cricfy-tv.net/promo/cricfy-promo.m3u8",
+      "is_free": false,
+      "stream_url": {
+        "Link 1": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+      },
+      "streams": [
+        {
+          "name": "Link 1",
+          "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+        }
+      ]
+    },
+    {
+      "match_id": "",
+      "title": "Sports Match",
+      "synopsis": "American football | Sports Match",
+      "status": "LIVE",
+      "time": "01:15:00",
+      "cover_image": "",
+      "match_url": "http://cricfy-tv.net/promo/cricfy-promo.m3u8",
+      "is_free": false,
+      "stream_url": {
+        "Link 1": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+      },
+      "streams": [
+        {
+          "name": "Link 1",
+          "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+        }
+      ]
+    },
+    {
+      "match_id": "",
+      "title": "Sports Match",
+      "synopsis": "American football | Sports Match",
+      "status": "LIVE",
+      "time": "21:30:00",
+      "cover_image": "",
+      "match_url": "http://cricfy-tv.net/promo/cricfy-promo.m3u8",
+      "is_free": false,
+      "stream_url": {
+        "Link 1": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+      },
+      "streams": [
+        {
+          "name": "Link 1",
+          "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+        }
+      ]
+    },
+    {
+      "match_id": "",
+      "title": "Sports Match",
+      "synopsis": "American football | Sports Match",
+      "status": "LIVE",
+      "time": "18:00:00",
       "cover_image": "",
       "match_url": "http://cricfy-tv.net/promo/cricfy-promo.m3u8",
       "is_free": false,
